@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Assignment lab 3</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+
+        background-color: #e5d9f2;
+        background-image: url("i-like-food.jpg.svg");
+        background-size: 300px 300px;
+
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    h1{
+        color: #1e3a8a;
+    }
+
+    h2{
+        color: #6d28d9;
+    }
+
+    .box{
+        width: 350px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        box-shadow: 4px 4px 12px rgba(0,0,0,0.3);
+        border-radius: 10px;
+    }
+
+    .count{
+        font-size: 48px;
+        font-weight: bold;
+        margin: 10px 0;
+    }
+
+    input{
+        width: 90%;
+        padding: 10px;
+        font-size: 16px;
+    }
+</style>
+</head>
+
+<body>
+
+    <h1>Assignment lab 3</h1>
+
+    <div class="box">
+        <h3>นับจำนวนตัวอักษร</h3>
+        <div id="result" class="count">0</div>
+        <input type="text" id="textInput" placeholder="ป้อนข้อความที่คุณต้องการ">
+
+        <h2>68088395 จิราภา รื่นเรณู</h2>
+        <p><strong>ลำดับเลขที่:</strong> 00</p>
+    </div>
+
+    <script>
+        const input = document.getElementById("textInput");
+        const result = document.getElementById("result");
+
+        input.addEventListener("input", function(){
+            result.textContent = input.value.length;
+        });
+    </script>
+
+</body>
+</html>
+
